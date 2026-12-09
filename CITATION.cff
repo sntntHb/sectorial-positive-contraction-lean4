@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Negative Resolution of Problems 2 and 7: Positive Contractive Semigroups on UMD-Banach Lattices Failing $\mathcal{R}$-Sectoriality (arXiv:1407.1142)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/sectorial-positive-contraction-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
