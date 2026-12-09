@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4737](https://img.shields.io/badge/unsolved--science-PR%20%234737-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4737)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990780.svg)](https://doi.org/10.5281/zenodo.24990780)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) negative resolution of **Problem 2** (bounded $H^{\infty}$-calculus, bounded imaginary powers, $\mathcal{R}$-analyticity) and **Problem 7** (strict and loose UMD dilations) in Stephan Fackler, *Regularity Properties of Sectorial Operators: Counterexamples and Open Problems* (`arXiv:1407.1142`, `ARXM-30153`).
 
