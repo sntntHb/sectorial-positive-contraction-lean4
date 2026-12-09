@@ -1,0 +1,23 @@
+{
+  "title": "Negative Resolution of Problems 2 and 7: Positive Contractive Semigroups on UMD-Banach Lattices Failing $\\mathcal{R}$-Sectoriality (arXiv:1407.1142)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) negative resolution of Problem 2 (bounded $H^{\\infty}$-calculus, bounded imaginary powers, $\\mathcal{R}$-analyticity) and Problem 7 (strict and loose UMD dilations) in Stephan Fackler, Regularity Properties of Sectorial Operators: Counterexamples and Open Problems (arXiv:1407.1142, ARXM-30153).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1407.1142",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
